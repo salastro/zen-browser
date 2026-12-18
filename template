@@ -1,6 +1,6 @@
 # Template file for 'zen-browser'
 pkgname=zen-browser
-version=1.26b
+version=1.27b
 revision=1
 only_for_archs="x86_64"
 wrksrc="${pkgname}-${version}"
@@ -10,7 +10,7 @@ maintainer="SalahDin Rezk <salah2112004@gmail.com>"
 license="MPL-2.0"
 homepage="https://www.zen-browser.app/"
 distfiles="https://github.com/zen-browser/desktop/releases/download/${version}/zen.linux-x86_64.tar.xz"
-checksum=2996c430c1d3e69cc0e18d562d42beaf10749a6b44c8f9104e145cee1e7f951d
+checksum=c712dcead842fa7273be1d4d7b3e03919d9fb28235b5dda9be0dfe7955737133
 
 do_install() {
 		# Install the files
